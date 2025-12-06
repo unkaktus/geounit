@@ -23,5 +23,3 @@ class GU():
             return (self.v*const.G/const.c**3).to(unit)
     def MLT(self, m, l, t):
         return self.Mass**m * self.Length**l * self.Time**t
-
-gu = GU(1)
