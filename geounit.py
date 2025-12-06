@@ -13,6 +13,7 @@ class GU():
         self.Luminosity = self.Energy/self.Time
         self.Density = self.MLT(1, -3, 0)
         self.Pressure = self.MLT(1, -1, -2)
+        self.Frequency = self.MLT(0, 0, -1)
     def _to(self, unit):
         if unit.is_equivalent(u.Msun):
             return self.v.to(unit)
